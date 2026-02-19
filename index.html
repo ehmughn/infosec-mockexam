@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InfoSec Mock Exam</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Menu Screen -->
+    <div id="menu-screen" class="screen">
+      <div class="menu-card">
+        <h2>Information Assurance and Security</h2>
+        <h3>Mock Exam</h3>
+        <p class="menu-description">
+          Multiple choice questions, all taken from the ppts provided :)
+        </p>
+        <div class="slider-container">
+          <label for="question-slider" class="slider-label"
+            >Number of Items</label
+          >
+          <input
+            type="range"
+            id="question-slider"
+            min="10"
+            max="100"
+            value="100"
+            class="question-slider"
+          />
+          <span id="slider-value" class="slider-value">All (100)</span>
+        </div>
+        <button id="start-btn" class="btn btn-primary">Start Exam</button>
+      </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen hidden">
+      <div class="quiz-header">
+        <div class="progress-info">
+          <span id="question-counter">Question 1 of 10</span>
+          <span id="score-tracker">Score: 0</span>
+        </div>
+        <div class="progress-bar-container">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+      </div>
+      <div class="quiz-card">
+        <p id="question-text" class="question-text"></p>
+        <div id="choices-container" class="choices-container"></div>
+        <div id="feedback" class="feedback hidden">
+          <p id="feedback-text"></p>
+          <p id="reference-text" class="reference"></p>
+        </div>
+        <button id="next-btn" class="btn btn-primary hidden">
+          Next Question
+        </button>
+      </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="results-screen" class="screen hidden">
+      <div class="results-card">
+        <h2>Exam Results</h2>
+        <div class="score-circle">
+          <span id="final-percentage">0%</span>
+        </div>
+        <p id="final-score" class="final-score-text"></p>
+        <p id="result-remark" class="result-remark"></p>
+
+        <div class="analytics-grid">
+          <div class="analytics-box correct-box">
+            <span id="correct-count" class="analytics-number">0</span>
+            <span class="analytics-label">Correct</span>
+          </div>
+          <div class="analytics-box wrong-box">
+            <span id="wrong-count" class="analytics-number">0</span>
+            <span class="analytics-label">Wrong</span>
+          </div>
+          <div class="analytics-box total-box">
+            <span id="total-count" class="analytics-number">0</span>
+            <span class="analytics-label">Total</span>
+          </div>
+        </div>
+
+        <h3 class="review-heading">Review Answers</h3>
+        <div id="review-container" class="review-container"></div>
+
+        <button id="retake-btn" class="btn btn-primary">Retake Exam</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
